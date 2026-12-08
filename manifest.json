@@ -1,0 +1,8 @@
+{
+  "name": "AGIBI CAFE POS",
+  "short_name": "AGIBI POS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#EDF3E1",
+  "theme_color": "#7DA557"
+}
